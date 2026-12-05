@@ -68,6 +68,6 @@ Aspiring Data Analyst
 
 ## Dashboard Preview
 
-![Spotify Dashboard](Screenshots/Screenshot.png)
+![Spotify Dashboard](Screenshot/Screenshot.png)
 
 
